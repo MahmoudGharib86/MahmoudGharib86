@@ -1,70 +1,67 @@
 <div align="center">
+  <img src="assets/profile-header.svg" alt="Mahmoud Gharib — Chief Accountant" width="100%">
 
-# Mahmoud Gharib · محمود غريب
+  <h2>Mahmoud Gharib | محمود غريب</h2>
+  <p><strong>Chief Accountant · رئيس حسابات</strong><br>Jeddah, Saudi Arabia · SOCPA Member</p>
 
-**Chief Accountant · رئيس حسابات**
-Financial Reporting · VAT & Zakat · ZATCA Compliance · Financial Tools
-
-📍 Jeddah, Saudi Arabia · SOCPA Member
-
-[![CV](https://img.shields.io/badge/Full_CV-mahmoudgharib86.github.io-0d1822?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mahmoudgharib86.github.io/CV/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-gharib-760a40112/)
-[![Email](https://img.shields.io/badge/Email-Contact-b58a4a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:acc.mahmoudgharib@gmail.com)
-
+  <a href="https://mahmoudgharib86.github.io/CV/"><img alt="Portfolio and CV" src="https://img.shields.io/badge/Portfolio_%26_CV-10253A?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/mahmoud-gharib-760a40112/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:acc.mahmoudgharib@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-B88F45?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </div>
 
----
+## Professional profile
 
-### 👋 About
+I am a Chief Accountant with accounting experience in Saudi Arabia since 2010, specializing in financial reporting, financial close, budgeting, cash flow management and tax compliance. I also build practical digital tools that help finance teams turn accounting data into clearer decisions.
 
-Chief Accountant with accounting experience in Saudi Arabia since 2010, leading month-end and year-end closing, financial reporting, budgeting, cash flow and tax compliance (VAT, Zakat, WHT).
+<div dir="rtl" align="right">
+رئيس حسابات بخبرة في المملكة العربية السعودية منذ عام 2010، متخصص في التقارير المالية والإقفال المحاسبي والموازنات والتدفقات النقدية والالتزام بمتطلبات الزكاة والضرائب. أهتم بتطوير الأدوات الرقمية التي تدعم جودة المعلومات المالية واتخاذ القرار.
+</div>
 
-Beyond the ledger, I build practical tools that make financial information clearer: interactive dashboards, professional references, and apps designed for Arabic users.
+## Selected public work
 
-> *Numbers tell a story. I make sure it's the right one.*
+| Project | Overview | Explore |
+| :--- | :--- | :--- |
+| **Professional CV** | Bilingual professional profile, experience, qualifications and areas of expertise. | [View CV](https://mahmoudgharib86.github.io/CV/) · [Repository](https://github.com/MahmoudGharib86/CV) |
+| **IFRS & IAS Reference** | Arabic accounting reference with practical examples, journal entries, audit observations and Saudi application notes. | [Open reference](https://mahmoudgharib86.github.io/ifrs-ias-reference/) · [Repository](https://github.com/MahmoudGharib86/ifrs-ias-reference) |
 
----
+## Areas of expertise
 
-### 🚀 Featured Projects
+| Discipline | Focus |
+| :--- | :--- |
+| Financial accounting | IFRS, financial statements, general ledger, period-end closing |
+| Planning & control | Budgeting, forecasting, cash flow, cost control, internal controls |
+| Tax & compliance | Zakat, VAT, WHT, ZATCA requirements |
+| Finance operations | AP & AR, reconciliations, payroll, WPS, audit coordination |
+| Digital finance | Financial dashboards, Excel automation, ERP systems, reporting tools |
 
-| Project | What it is | Live |
-|---|---|---|
-| 📘 **[IFRS & IAS Reference](https://github.com/MahmoudGharib86/ifrs-ias-reference)** | Comprehensive Arabic reference covering 44 IFRS & IAS standards, with worked examples, journal entries, common audit findings and Saudi practice notes | [Open ↗](https://mahmoudgharib86.github.io/ifrs-ias-reference/) |
-| ⚖️ **[Mizan](https://github.com/MahmoudGharib86/mizan)** | Local-first personal finance app with an Arabic identity: multi-currency accounts, reports and optional Google Drive backup | [Open ↗](https://mahmoudgharib86.github.io/mizan/) |
-| 🕌 **[Manasik](https://github.com/MahmoudGharib86/manasik)** | Android app bringing together Quran, prayer times, Qibla, adhkar and shared Khatmas, with an Always On Display verse | [Open ↗](https://mahmoudgharib86.github.io/manasik/) |
+## Systems & tools
 
-
----
-
-### 🧾 Core Expertise
-
-`Financial Reporting` `Month & Year-End Closing` `General Ledger` `Budgeting & Forecasting` `Cash Flow` `AP & AR` `Reconciliations` `VAT · Zakat · WHT` `ZATCA` `Payroll & WPS` `Cost Control` `Internal Controls` `Audit Coordination` `IFRS`
-
-### 🛠️ Systems & Tools
-
-![Dynamics NAV](https://img.shields.io/badge/Dynamics_NAV-002050?style=flat-square&logo=dynamics365&logoColor=white)
+**ERP & accounting**<br>
+![Dynamics NAV](https://img.shields.io/badge/Dynamics_NAV-10253A?style=flat-square)
 ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
 ![Xero](https://img.shields.io/badge/Xero-13B5EA?style=flat-square&logo=xero&logoColor=white)
-![Daftra](https://img.shields.io/badge/Daftra-1F6FEB?style=flat-square)
+![Daftra](https://img.shields.io/badge/Daftra-315E80?style=flat-square)
 ![Foodics](https://img.shields.io/badge/Foodics-5A2D82?style=flat-square)
+
+**Analytics & development**<br>
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
----
+## Education & professional development
 
-### 🎓 Education & Certifications
-
-- **B.Com, Accounting** · Zagazig University
-- **SOCPA Membership** · No. 5681
-- **Data Analysis Diploma** · WellGrow Academy
-- **Accounts Manager Diploma** · Rawash Academy
+- B.Com in Accounting · Zagazig University
+- SOCPA Member
+- Data Analysis Diploma · WellGrow Academy
+- Accounts Manager Diploma · Rawash Academy
 
 ---
 
 <div align="center">
-
-🌐 Arabic · English  ·  📄 [Download CV (EN)](https://mahmoudgharib86.github.io/CV/assets/cv/Mahmoud-Gharib-CV-English.pdf) · [تحميل السيرة الذاتية (AR)](https://mahmoudgharib86.github.io/CV/assets/cv/Mahmoud-Gharib-CV-Arabic.pdf)
-
+  <strong>Professional CV</strong><br><br>
+  <a href="https://mahmoudgharib86.github.io/CV/assets/cv/Mahmoud-Gharib-CV-English.pdf">Download English CV (PDF)</a> ·
+  <a href="https://mahmoudgharib86.github.io/CV/assets/cv/Mahmoud-Gharib-CV-Arabic.pdf">تحميل السيرة الذاتية العربية (PDF)</a>
+  <br><br>
+  Arabic · English
 </div>
